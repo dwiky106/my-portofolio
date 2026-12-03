@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio — Nama Kamu</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">dwiky<span> .portofolio</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#projects">Proyek</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="hero-greeting">👋 <span data-field="greeting">Hai, saya</span></p>
+
+        <h1 class="hero-name flash-text" data-field="name">Dwiky Fitrian Prayoga, S.Pi</h1>
+
+        <h2 class="hero-role">
+          <span id="typewriter">Frontend Developer</span><span class="cursor">|</span>
+        </h2>
+
+        <p class="hero-desc" data-field="heroDesc">
+            Saya membangun website yang cepat, rapi, dan enak dipakai.
+            Berfokus pada JavaScript, CSS, dan pengalaman pengguna yang bersih.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+          <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="avatar-wrap">
+  <img id="avatar" src="" alt="Foto Profil" />
+</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RIWAYAT PENDIDIKAN ===== -->
+  <section class="section" id="education">
+  <h2>Riwayat Pendidikan</h2>
+  <div id="eduList" class="edu-list"></div>
+</section>
+
+  <!-- ===== PENGALAMAN KERJA ===== -->
+<!-- ===== PENGALAMAN KERJA ===== -->
+<section class="section" id="experience">
+  <div class="container">
+    <h2 class="section-title">Pengalaman Kerja</h2>
+    <div class="timeline" id="expList"></div>
+  </div>
+</section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <h2 class="section-title">Project</h2>
+      <p class="section-sub">Ringkasan project yang telah saya kerjakan.</p>
+      <div class="project-grid" id="projectGrid">
+        <!-- Kartu proyek akan di-render oleh JS -->
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- ===== CONTACT ===== -->
+  <section id="kontak">
+  <h2>Mari terhubung atau bekerja sama</h2>
+  <div id="contactLinks" class="contact-links"></div>
+</section>
+
+<dialog id="contactDialog">
+  <div class="dialog-body">
+    <button id="dialogClose" class="dialog-close" type="button" aria-label="Tutup">×</button>
+    <p id="dialogTitle" class="dialog-title"></p>
+    <p id="dialogValue" class="dialog-value"></p>
+    <button id="dialogCopy" class="dialog-copy" type="button">Salin</button>
+  </div>
+</dialog>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Dwiky Fitrian Prayoga.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="projModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true">
+    <button class="modal-close" data-close aria-label="Tutup">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+  <!-- Data dari Firestore (harus dimuat agar nama, greeting, dan about bisa berubah) -->
+  <script type="module" src="js/portfolio-data.js"></script>
+  <script type="module" src="js/main.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
